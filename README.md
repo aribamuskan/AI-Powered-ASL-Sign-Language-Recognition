@@ -342,3 +342,11 @@ The experiments showed that preprocessing methods can affect different alphabet 
 This project is developed for academic and educational purposes.
 
 Dataset usage is subject to the original dataset's licensing and terms.
+## ?? Live Demo
+
+Try the live application:
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-powered-asl-sign-language-recognition-dg6o2gbyfjda5va7vh8mv.streamlit.app/)
+
+**Live Application:** https://ai-powered-asl-sign-language-recognition-dg6o2gbyfjda5va7vh8mv.streamlit.app/
+

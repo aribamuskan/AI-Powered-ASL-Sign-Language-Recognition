@@ -1,0 +1,8 @@
+{
+    "dataset": "test",
+    "total_samples": 4268,
+    "accuracy": 0.892,
+    "precision_macro": 0.8511,
+    "recall_macro": 0.8507,
+    "f1_score_macro": 0.8456
+}

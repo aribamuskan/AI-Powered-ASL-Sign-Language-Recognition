@@ -1,0 +1,15 @@
+{
+    "total_test_samples": 4268,
+    "total_AS_samples": 204,
+    "A_samples": 98,
+    "S_samples": 106,
+    "feature_count": 63,
+    "prediction_groups": {
+        "Correct_A": 7,
+        "A_predicted_as_T": 38,
+        "A_predicted_as_G": 20,
+        "Correct_S": 13,
+        "S_predicted_as_A": 92
+    },
+    "analysis_note": "This analysis compares normalized hand landmark features. Feature differences alone do not prove which anatomical landmark causes classification errors."
+}

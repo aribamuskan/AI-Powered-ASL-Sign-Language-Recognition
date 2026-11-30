@@ -1,0 +1,6 @@
+group,sample_count,average_confidence
+Correct_A,7,0.7664
+A_predicted_as_T,38,0.9986
+A_predicted_as_G,20,0.722
+Correct_S,13,0.7821
+S_predicted_as_A,92,0.7871

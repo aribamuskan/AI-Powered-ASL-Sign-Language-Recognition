@@ -1,0 +1,14 @@
+
+tensorflow==2.22.0rc1
+opencv-python==5.1.0.95
+mediapipe==1.2.3
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+streamlit==1.67.0
+Pillow==13.0.0
+streamlit-webrtc==0.79.1
+av==19.0.2
+pyttsx3==2.99
+datasets==5.2.0

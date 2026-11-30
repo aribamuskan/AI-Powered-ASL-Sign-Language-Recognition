@@ -1,0 +1,259 @@
+{
+    "experiment": "Paired Original vs CLAHE",
+    "confidence_threshold": 0.1,
+    "samples_per_letter": 200,
+    "random_seed": 42,
+    "total_images": 4800,
+    "original": {
+        "detected": 4268,
+        "failed": 532,
+        "detection_rate": 88.92
+    },
+    "clahe": {
+        "detected": 3947,
+        "failed": 853,
+        "detection_rate": 82.23
+    },
+    "per_letter": {
+        "A": {
+            "original_detected": 98,
+            "original_failed": 102,
+            "clahe_detected": 85,
+            "clahe_failed": 115,
+            "total": 200,
+            "original_rate": 49.0,
+            "clahe_rate": 42.5,
+            "difference": -6.5
+        },
+        "B": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "C": {
+            "original_detected": 183,
+            "original_failed": 17,
+            "clahe_detected": 114,
+            "clahe_failed": 86,
+            "total": 200,
+            "original_rate": 91.5,
+            "clahe_rate": 57.0,
+            "difference": -34.5
+        },
+        "D": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "E": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 142,
+            "clahe_failed": 58,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 71.0,
+            "difference": -29.0
+        },
+        "F": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "G": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "H": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 198,
+            "clahe_failed": 2,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 99.0,
+            "difference": -1.0
+        },
+        "I": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 192,
+            "clahe_failed": 8,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 96.0,
+            "difference": -4.0
+        },
+        "K": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "L": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "M": {
+            "original_detected": 198,
+            "original_failed": 2,
+            "clahe_detected": 109,
+            "clahe_failed": 91,
+            "total": 200,
+            "original_rate": 99.0,
+            "clahe_rate": 54.5,
+            "difference": -44.5
+        },
+        "N": {
+            "original_detected": 109,
+            "original_failed": 91,
+            "clahe_detected": 88,
+            "clahe_failed": 112,
+            "total": 200,
+            "original_rate": 54.5,
+            "clahe_rate": 44.0,
+            "difference": -10.5
+        },
+        "O": {
+            "original_detected": 122,
+            "original_failed": 78,
+            "clahe_detected": 163,
+            "clahe_failed": 37,
+            "total": 200,
+            "original_rate": 61.0,
+            "clahe_rate": 81.5,
+            "difference": 20.5
+        },
+        "P": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 200,
+            "clahe_failed": 0,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 100.0,
+            "difference": 0.0
+        },
+        "Q": {
+            "original_detected": 106,
+            "original_failed": 94,
+            "clahe_detected": 111,
+            "clahe_failed": 89,
+            "total": 200,
+            "original_rate": 53.0,
+            "clahe_rate": 55.5,
+            "difference": 2.5
+        },
+        "R": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 161,
+            "clahe_failed": 39,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 80.5,
+            "difference": -19.5
+        },
+        "S": {
+            "original_detected": 106,
+            "original_failed": 94,
+            "clahe_detected": 153,
+            "clahe_failed": 47,
+            "total": 200,
+            "original_rate": 53.0,
+            "clahe_rate": 76.5,
+            "difference": 23.5
+        },
+        "T": {
+            "original_detected": 146,
+            "original_failed": 54,
+            "clahe_detected": 146,
+            "clahe_failed": 54,
+            "total": 200,
+            "original_rate": 73.0,
+            "clahe_rate": 73.0,
+            "difference": 0.0
+        },
+        "U": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 199,
+            "clahe_failed": 1,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 99.5,
+            "difference": -0.5
+        },
+        "V": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 199,
+            "clahe_failed": 1,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 99.5,
+            "difference": -0.5
+        },
+        "W": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 148,
+            "clahe_failed": 52,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 74.0,
+            "difference": -26.0
+        },
+        "X": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 159,
+            "clahe_failed": 41,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 79.5,
+            "difference": -20.5
+        },
+        "Y": {
+            "original_detected": 200,
+            "original_failed": 0,
+            "clahe_detected": 180,
+            "clahe_failed": 20,
+            "total": 200,
+            "original_rate": 100.0,
+            "clahe_rate": 90.0,
+            "difference": -10.0
+        }
+    }
+}

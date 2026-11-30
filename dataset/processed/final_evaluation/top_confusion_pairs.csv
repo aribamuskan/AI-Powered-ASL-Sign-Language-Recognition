@@ -1,0 +1,16 @@
+actual_label,predicted_label,count
+S,A,92
+A,T,38
+C,O,36
+R,U,36
+T,A,34
+T,N,31
+C,E,31
+T,E,21
+A,G,20
+O,S,19
+O,M,14
+T,S,13
+A,S,11
+O,T,10
+X,P,8
